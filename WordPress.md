@@ -53,6 +53,7 @@ Dans `quai10-wordpress` :
 ## Mettre le site à jour (en production)
 
 Dans `quai10-template` :
+
 1. Taguez et poussez une nouvelle version du thème (dans la branche `master`).
 
 Dans `quai10-wordpress` :
