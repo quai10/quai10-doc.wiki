@@ -1,0 +1,25 @@
+{
+  "name": "quai10-doc",
+  "description": "Documentation about all sorts of things at Quai n°10 ",
+  "version": "0.1.0",
+  "author": "Quai n°10",
+  "bugs": "https://github.com/quai10/quai10-doc/issues",
+  "devDependencies": {
+    "grunt": "~1.0.0",
+    "grunt-fixpack": "~0.1.0",
+    "grunt-jslint": "~1.1.14",
+    "grunt-jsonlint": "~1.1.0",
+    "grunt-markdownlint": "~1.0.7"
+  },
+  "homepage": "https://github.com/quai10/quai10-doc/wiki",
+  "keywords": [
+    "documentation",
+    "markdown"
+  ],
+  "license": "GPL-3.0",
+  "main": "Home.md",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/quai10/quai10-doc.wiki.git"
+  }
+}
