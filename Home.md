@@ -15,3 +15,6 @@ La documentation est rédigée en Markdown.
 * Serveur web
   * [Caractéristiques de l'hébergement](Hébergement)
   * [Sauvegardes](Sauvegardes)
+* Réseau local
+  * [Structure du réseau](Réseau-local)
+  * [Monitoring](Monitoring)
