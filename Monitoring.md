@@ -13,6 +13,13 @@ permet d'avoir un aperçu de l'état de chaque machine.
 
 Les fichiers de configuration se trouvent dans `/etc/nagios3/conf.d/`.
 
+Nagios surveille les éléments suivants :
+
+* La box SFR ;
+* Le modem OVH ;
+* L'OverTheBox ;
+* Le VPS.
+
 ## Sonde Atlas
 
 Une [sonde Atlas](https://atlas.ripe.net/about/probes/)
