@@ -1,4 +1,4 @@
-# Hébergement
+# Caractéristiques de l'hébergement
 
 ## VPS
 

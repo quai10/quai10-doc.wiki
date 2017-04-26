@@ -1,4 +1,4 @@
-# Dolibarr
+# Installation et configuration de Dolibarr
 
 [Dolibarr](http://www.dolibarr.fr/) est utilisé pour gérer la comptabilité de l'association.
 

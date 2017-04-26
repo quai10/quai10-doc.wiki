@@ -1,4 +1,4 @@
-# ElkarBackup
+# Installation et configuration d'ElkarBackup
 
 [ElkarBackup](http://www.elkarbackup.org/)
 est utilisé pour gérer les sauvegardes de données importantes.

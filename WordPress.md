@@ -1,4 +1,4 @@
-# WordPress
+# Installation et configuration de WordPress
 
 Documentation du setup WordPress utilisé sur [quai10.org](https://quai10.org/).
 
