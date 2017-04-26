@@ -11,6 +11,7 @@ La documentation est rédigée en Markdown.
   * [WordPress](WordPress)
   * [Dolibarr](Dolibarr)
   * [ElkarBackup](ElkarBackup)
+  * [Certbot](Certbot)
 * Serveur web
   * [Caractéristiques de l'hébergement](Hébergement)
   * [Sauvegardes](Sauvegardes)
