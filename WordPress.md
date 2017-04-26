@@ -7,7 +7,8 @@ Documentation du setup WordPress utilisé sur [quai10.org](https://quai10.org/).
 Tout le WordPress est géré dans le dépôt [quai10-wordpress](https://github.com/quai10/quai10-wordpress).
 Il possède deux branches, `master` et `develop`.
 
-`master` correspond à ce qui est en production et `develop` à ce qui est en préproduction.
+`master` correspond à ce qui est en [production](https://quai10.org/)
+et `develop` à ce qui est en [préproduction](https://quai10.org/preprod/).
 Afin de suivre plus facilement l'historique des modifications, on utilise des tags
 avec un [versioning sémantique](http://semver.org/).
 
