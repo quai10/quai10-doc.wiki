@@ -8,7 +8,7 @@ afin de surveiller le réseau local ainsi le VPS.
 Il envoie à intervalle régulier un ping (ainsi qu'une requête HTTP si c'est pertinent)
 vers chaque machine à surveiller et prévient par mail si une machine cesse de répondre.
 
-L'[interface web](https://monitoring.quai10.org/nagios3/)
+L'[interface web](https://monitoring.quai10.org/)
 permet d'avoir un aperçu de l'état de chaque machine.
 
 Les fichiers de configuration se trouvent dans `/etc/nagios3/conf.d/`.

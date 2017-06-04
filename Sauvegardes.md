@@ -21,4 +21,4 @@ Ce logiciel effectue des copies régulières des éléments suivants :
 * Le code source et les images du site web ;
 * Les sauvegardes des bases de données générées par AutoMySQLBackup.
 
-Il est administrable via une [interface web](https://monitoring.quai10.org/elkarbackup/).
+Il est administrable via une [interface web](https://backup.quai10.org/).
