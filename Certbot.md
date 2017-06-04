@@ -46,3 +46,8 @@ Le paquet est mis à jour avec le reste du système :
 sudo aptitude update
 sudo aptitude upgrade
 ```
+
+## Raspberry Pi
+
+Le paquet `certbot` n'est pas (encore) disponible sur Raspian,
+donc on utilise [certbot-auto](https://certbot.eff.org/#debianother-apache).

@@ -44,10 +44,10 @@ mais on utilise maintenant le service de mail d'OVH.
 En plus du VPS, un [Raspberry Pi](https://www.raspberrypi.org/)
 est installé dans l'Entrepôt.
 Il est utilisé principalement
-pour le [monitoring](https://monitoring.quai10.org/nagios3/) du réseau local
-et les [sauvegardes](https://monitoring.quai10.org/elkarbackup/) du VPS.
+pour le [monitoring](https://monitoring.quai10.org/) du réseau local
+et les [sauvegardes](https://backup.quai10.org/) du VPS.
 
-Le système d'exploitation utilisé est Debian Wheezy.
+Le système d'exploitation utilisé est Debian Jessie.
 
 L'utilisateur utilisé pour se connecter est `pi`.
 La connexion se fait à l'aide de clefs SSH.
