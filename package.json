@@ -17,7 +17,7 @@
     "markdown"
   ],
   "license": "GPL-3.0",
-  "main": "Home.md",
+  "main": "Gruntfile.js",
   "repository": {
     "type": "git",
     "url": "https://github.com/quai10/quai10-doc.wiki.git"
